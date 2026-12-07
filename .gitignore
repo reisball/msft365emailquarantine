@@ -15,6 +15,7 @@ env/
 # Build output
 dist/
 build/
+/manifest.json
 
 # Secrets
 .env
