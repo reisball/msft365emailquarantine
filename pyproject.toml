@@ -1,5 +1,5 @@
 [project]
-name = "ms-defender-quarantine-manager"
+name = "msdefenderquarantinemanager"
 version = "1.1.2"
 description = "Ingest Microsoft Defender quarantine emails through Azure Automation into native SOAR or ES workflows. Inspect, release or deny quarantine messages."
 license = "Apache-2.0"
